@@ -1,0 +1,32 @@
+
+.infoBox {
+    text-align: center;
+    margin: 10px auto;
+    padding: px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    max-width: 800px;
+  
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.MuiCard-root {
+    border-radius: 16px !important;
+    box-shadow: 0 6px 18px rgba(63, 81, 181, 0.15) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.MuiCard-root:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(63, 81, 181, 0.25) !important;
+}
+
+.MuiSvgIcon-root {
+    font-size: 1.4rem;
+    color: #ff9800;
+}
